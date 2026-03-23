@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá, eu sou Daniela Lara 👋
 
-<!--
-**daniela-mlara/daniela-mlara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Ciência da Computação e estou construindo minha trajetória na área de TI.
 
-Here are some ideas to get you started:
+## Atualmente
+- Estudando programação e desenvolvimento
+- Aprendendo Git e GitHub
+- Organizando meus projetos e estudos da faculdade
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Objetivos
+- Evoluir profissionalmente na área de tecnologia
+- Construir meu portfólio no GitHub
+- Compartilhar minha evolução e meus aprendizados
+
+## Por aqui você vai encontrar
+- Projetos de estudo
+- Atividades e exercícios da faculdade
+- Registros da minha evolução na área de TI
